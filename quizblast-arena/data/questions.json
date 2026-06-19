@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "question": "What is the powerhouse of the cell?",
+    "answers": ["Nucleus", "Mitochondria", "Ribosome", "Membrane"],
+    "correct_answer": 1,
+    "category": "Biology",
+    "difficulty": "easy"
+  },
+  {
+    "id": 2,
+    "question": "What is 8 × 7?",
+    "answers": ["54", "56", "62", "48"],
+    "correct_answer": 1,
+    "category": "Math",
+    "difficulty": "easy"
+  },
+  {
+    "id": 3,
+    "question": "Which element's chemical symbol is O?",
+    "answers": ["Osmium", "Oganesson", "Oxygen", "Gold"],
+    "correct_answer": 2,
+    "category": "Chemistry",
+    "difficulty": "easy"
+  },
+  {
+    "id": 4,
+    "question": "How many continents are there?",
+    "answers": ["5", "6", "7", "8"],
+    "correct_answer": 2,
+    "category": "Geography",
+    "difficulty": "easy"
+  }
+]
